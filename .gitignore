@@ -1,0 +1,9 @@
+node_modules/
+vendor/
+.venv/
+vips-*/
+*.tar.xz
+output.jpg
+*.log
+.DS_Store
+
